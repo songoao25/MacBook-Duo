@@ -1,11 +1,15 @@
 # MacBook Duo
 
-**English** | [**简体中文**](README.zh-CN.md)
+[![GitHub stars](https://img.shields.io/github/stars/songoao25/MacBook-Duo)](https://github.com/songoao25/MacBook-Duo/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/songoao25/MacBook-Duo)](https://github.com/songoao25/MacBook-Duo/forks)
+[![Last commit](https://img.shields.io/github/last-commit/songoao25/MacBook-Duo)](https://github.com/songoao25/MacBook-Duo/commits)
+[![Issues](https://img.shields.io/github/issues/songoao25/MacBook-Duo)](https://github.com/songoao25/MacBook-Duo/issues)
+
+**English** | [简体中文](README.zh-CN.md)
 
 [![CI](https://github.com/songoao25/MacBook-Duo/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/songoao25/MacBook-Duo/actions/workflows/ci.yml)
 [![CodeQL](https://github.com/songoao25/MacBook-Duo/actions/workflows/codeql.yml/badge.svg?branch=main)](https://github.com/songoao25/MacBook-Duo/actions/workflows/codeql.yml)
 [![Release](https://img.shields.io/github/v/release/songoao25/MacBook-Duo?include_prereleases)](https://github.com/songoao25/MacBook-Duo/releases)
-[![Last commit](https://img.shields.io/github/last-commit/songoao25/MacBook-Duo)](https://github.com/songoao25/MacBook-Duo/commits/main)
 [![Platform](https://img.shields.io/badge/platform-macOS%2015%2B-blue)](https://www.apple.com/macos/)
 [![Architecture](https://img.shields.io/badge/architecture-Apple%20Silicon%20%28arm64%29-6f42c1)](https://support.apple.com/en-us/116943)
 [![Status](https://img.shields.io/badge/status-beta%200.6-orange)](CHANGELOG.md)
